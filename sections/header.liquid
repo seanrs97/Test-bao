@@ -1,0 +1,85 @@
+{{ 'header.css' | asset_url | stylesheet_tag: preload: true }}
+
+{% comment %} HEADER {% endcomment %}
+<div class="hd-Header_Main">
+  <div class="hd-Banner_Main">
+    {% comment %} logo {% endcomment %}
+    <div class="hd-Banner_Logo">
+      <a href="/" class="hd-Logo" aria-label="Logo">
+        <logo-scroll class="hd-Logo_Scroll">
+          <div class="hd-Logo_Image">
+            {% render 'icon-logo' %}
+          </div>
+        </logo-scroll>
+      </a>
+    </div>
+  </div>
+
+  <div class="hd-Banner_Ancillary">
+    {% comment %} search {% endcomment %}
+    <div class="hd-Banner_Search">
+
+    </div>
+    {% comment %} icons {% endcomment %}
+    <div class="hd-Banner_Items">
+
+    </div>
+  </div>
+
+  {% comment %} MEGA MENU {% endcomment %}
+  {% comment %} search {% endcomment %}
+  {% comment %} menus {% endcomment %}
+  {% comment %} shop by model {% endcomment %}
+  {% comment %} shop by color {% endcomment %}
+  {% comment %} featured products {% endcomment %}
+  {% comment %} additional links {% endcomment %}
+
+  {% comment %} SEARCH {% endcomment %}
+  {% comment %} popular searches {% endcomment %}
+  {% comment %} featured collections {% endcomment %}
+  {% comment %} useful pages {% endcomment %}
+
+</div>
+
+<div>
+
+</div>
+
+
+{% schema %}
+{
+  "name": "t:names.header",
+  "tag": "header",
+  "class": "header-section",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "enable_sticky_header",
+      "label": "Enable Sticky Header",
+      "default": true
+    },
+    {
+      "type": "link_list",
+      "id": "navigation_linklist",
+      "label": "Navigation menu"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "mega_menu",
+      "name": "Mega Menu",
+      "settings": 
+      [
+        {
+          "type": "text",
+          "id": "menu_item",
+          "label": "Menu item to link to",
+          "info": "Select the menu item you would like this mega menu to be linked to. I.e. 'Shop' or 'Collections'.",
+          "default": "Men"
+        }
+      ]
+    }
+  ],
+  "presets": []
+}
+{% endschema %}

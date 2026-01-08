@@ -1,0 +1,36 @@
+{%- liquid
+  assign is_dev_theme = false
+
+  if theme.name contains 'Development ('
+    assign is_dev_theme = true
+  endif
+-%}
+
+<script>
+  window.BAO = window.BAO || {};
+  window.theme = window.theme || {};
+
+  document.documentElement.classList.remove('util-NoJs');
+
+  window.theme = {
+    isDevTheme: {{ is_dev_theme }},
+    moneyFormat: {{ shop.money_format | json }},
+    orderLimit: {{ settings.order_quantity_limit | default: 3 }},
+    string: {
+      addToCart: 'Add to Cart',
+      soldOut: 'Sold Out',
+      preOrder: 'Pre Order',
+      unavilable: 'Unavailable',
+      saveHtml: 'Save {{ savings }}',
+      limitExceeded: 'Limit Exceeded',
+      maxQuantity: 'Maximum quantity',
+      size: 'Size',
+      selectSize: 'Select Size',
+    }
+  }
+
+  {% if settings.enable_cart_total_limit and settings.cart_total_limit != blank %}
+    window.theme.cartLimit = {{ settings.cart_total_limit | plus: 0 }}
+  {% endif %}
+
+</script>

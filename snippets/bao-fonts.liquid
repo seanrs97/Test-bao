@@ -1,0 +1,85 @@
+{%- if include_preload == true -%}
+  {% # theme-check-disable AssetPreload %}
+  <link rel="preload" href="{{ 'unity-sans-light.woff2' | asset_url }}" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="{{ 'unity-sans-regular.woff2' | asset_url }}" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="{{ 'unity-sans-medium.woff2' | asset_url }}" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="{{ 'unity-sans-bold.woff2' | asset_url }}" as="font" type="font/woff2" crossorigin />
+  {% # theme-check-enable AssetPreload %}
+{%- endif -%}
+
+
+<style>
+  /*
+  |--------------------------------------------------------------------------
+  | Unity Sans
+  |--------------------------------------------------------------------------
+  |
+  */
+  @font-face {
+    font-family: 'Unity Sans';
+    font-style: normal;
+    font-weight: 300;
+    src:
+      url('{{ 'unity-sans-light.woff2' | asset_url }}') format('woff2');
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Unity Sans';
+    font-style: italic;
+    font-weight: 300;
+    src:
+      url('{{ 'unity-sans-light-italic.woff2' | asset_url }}') format('woff2');
+    font-display: swap;
+  }
+  
+  @font-face {
+    font-family: 'Unity Sans';
+    font-style: normal;
+    font-weight: 400;
+    src:
+      url('{{ 'unity-sans-regular.woff2' | asset_url }}') format('woff2');
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Unity Sans';
+    font-style: italic;
+    font-weight: 400;
+    src:
+      url('{{ 'unity-sans-italic.woff2' | asset_url }}') format('woff2');
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'Unity Sans';
+    font-style: normal;
+    font-weight: 500;
+    src:
+      url('{{ 'unity-sans-medium.woff2' | asset_url }}') format('woff2');
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Unity Sans';
+    font-style: italic;
+    font-weight: 500;
+    src:
+      url('{{ 'unity-sans-medium-italic.woff2' | asset_url }}') format('woff2');
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'Unity Sans';
+    font-style: normal;
+    font-weight: 700;
+    src:
+      url('{{ 'unity-sans-bold.woff2' | asset_url }}') format('woff2');
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Unity Sans';
+    font-style: italic;
+    font-weight: 700;
+    src:
+      url('{{ 'unity-sans-bold-italic.woff2' | asset_url }}') format('woff2');
+    font-display: swap;
+  }
+</style>

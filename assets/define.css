@@ -1,0 +1,17 @@
+/* stylelint-disable */
+:root {
+    /*
+  |--------------------------------------------------------------------------
+  | Colours
+  |--------------------------------------------------------------------------
+  |
+  */
+  --Color_Brand: #0e3cf6;
+  --Color_Light: #FFFFFF;
+
+  --Color_Background: var(--Color_Background_Light);
+  --Color_Background_Light: #e6e3e6;
+
+  --Color_Border: var(--Color_Border_Light);
+  --Color_Border_Light: #2222221a;
+}
